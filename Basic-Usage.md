@@ -118,5 +118,5 @@ public class MyObjectConverter implements DataConverter<MyObject> {
 
 The `DataConverter` needs to be registered into `ConverterRegistry` so that the code knows what to use to encode/decode the class. To do so, all that needs to be done is to run the following code ONCE (per process. Static code blocks are useful here):
 ```java
-ConverterRegistry.register(MyClass.class, new MyClassConverter());
+ConverterRegistry.register(MyObject.class, new MyObjectConverter());
 ```
