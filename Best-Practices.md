@@ -5,7 +5,7 @@
 
 # Recommendations
 * Be careful of lists. Even though lists are supported, it is common to initialise a list as follows:
-``` java
-new ArrayList<Integer>(){{ add(1); add(2); }}
-```
-The above is not an `ArrayList`, it is an anonymous class that extends an `ArrayList`. Therefore, it cannot be saved. If it is unknown where a list comes from, it is recommended to first copy the list to a new list/array before storing it in the bundle.
+  ``` java
+  new ArrayList<Integer>(){{ add(1); add(2); }}
+  ```
+  The above is not an `ArrayList`, it is an anonymous class that extends an `ArrayList`. Therefore, it cannot be saved. If it is unknown where a list comes from, it is recommended to first copy the list to a new list/array before storing it in the bundle.
