@@ -111,7 +111,8 @@ public class MyObjectConverter implements DataConverter<MyObject> {
       // this would require somethingElse to be non final.
       obj.somethingElse = bundle.readObject("something");
     }
-}```
+}
+```
 
 ### Register the `DataConverter`
 
